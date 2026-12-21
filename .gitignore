@@ -1,0 +1,10 @@
+.venv/
+.tools/
+__pycache__/
+results/
+*.log
+*.tar.gz
+.env*
+.DS_Store
+.ruff_cache/
+.analysis/
